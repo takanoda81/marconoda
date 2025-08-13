@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Marco Noda | Estrategia, Transformación Digital y KPIs Automatizados</title>
+  <meta name="description" content="Consultoría ejecutiva para PYMEs y medianas empresas: planificación estratégica en 8 semanas, transformación digital con KPIs automatizados en Power BI y acompañamiento directivo (CEO/COO)." />
+  <meta property="og:title" content="Marco Noda | Estrategia + Datos + Ejecución" />
+  <meta property="og:description" content="Planificación estratégica, KPIs automatizados y ejecución disciplinada para crecer con rentabilidad." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://marconoda.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b0e14;--card:#111520;--muted:#8d97a3;--brand:#4fd1c5;--text:#e8eef6;--accent:#7aa2f7}
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:var(--brand);text-decoration:none}
+    a:hover{opacity:.9}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{position:sticky;top:0;background:rgba(11,14,20,.7);backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid rgba(255,255,255,.06);z-index:10}
+    .nav{display:flex;align-items:center;justify-content:space-between}
+    .logo{display:flex;gap:10px;align-items:center;font-weight:700;letter-spacing:.3px}
+    .logo-dot{width:10px;height:10px;border-radius:50%;background:var(--brand)}
+    .nav a{margin-left:18px;font-weight:600;color:#c8d3e0}
+    .btn{border:0;border-radius:12px;padding:12px 18px;background:var(--brand);color:#0b0e14;font-weight:700;box-shadow:0 6px 20px rgba(79,209,197,.35)}
+    .btn.outline{background:transparent;color:var(--text);border:1px solid rgba(255,255,255,.18)}
+    .hero{padding:80px 0;display:grid;grid-template-columns:1.2fr .8fr;gap:32px}
+    .badge{display:inline-block;padding:6px 10px;border:1px solid rgba(255,255,255,.2);border-radius:999px;font-size:12px;color:#c7d2e0}
+    h1{font-size:44px;line-height:1.1;margin:14px 0 10px}
+    .lead{font-size:18px;color:var(--muted);max-width:56ch}
+    .card{background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:18px;padding:22px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    h2{font-size:28px;margin:8px 0 4px}
+    h3{font-size:18px;margin:4px 0}
+    .kpi{display:flex;gap:18px}
+    .kpi .n{font-size:32px;font-weight:800;color:var(--accent)}
+    section{padding:36px 0}
+    .footer{padding:40px 0;border-top:1px solid rgba(255,255,255,.06);color:#9aa7b6}
+    .tag{display:inline-block;margin:6px 6px 0 0;padding:6px 10px;border-radius:999px;background:rgba(122,162,247,.12);color:#cfe0ff;border:1px solid rgba(122,162,247,.35);font-size:12px}
+    .process{counter-reset:step}
+    .step{position:relative;padding-left:46px}
+    .step:before{counter-increment:step;content:counter(step);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:#182032;color:#cfe0ff;border:1px solid rgba(122,162,247,.35);display:flex;align-items:center;justify-content:center;font-weight:800}
+    .cta{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
+    .disclaimer{font-size:12px;color:#94a3b8}
+    @media (max-width:900px){.hero{grid-template-columns:1fr}.grid-3{grid-template-columns:1fr}.grid-2{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="logo"><span class="logo-dot"></span> Marco Noda · Consultor</div>
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#contacto" class="btn">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <span class="badge">Estrategia + Datos + Ejecución</span>
+        <h1>Hacemos que tu empresa crezca <em>con disciplina</em> y <em>con datos</em>.</h1>
+        <p class="lead">Implemento <strong>planificación estratégica en 8 semanas</strong>, <strong>KPI automatizados con Power BI</strong> y <strong>acompañamiento ejecutivo</strong> (CEO/COO) para asegurar ejecución real. Enfocado en PYMEs y medianas de manufactura, distribución y servicios.</p>
+        <div class="cta">
+          <a class="btn" href="#contacto">Quiero hablar</a>
+          <a class="btn outline" href="#servicios">Ver servicios</a>
+        </div>
+        <div style="margin-top:20px" class="disclaimer">Basado en experiencia en LATAM y EE.UU. — Monterrey / Puerto Rico.</div>
+      </div>
+      <div class="card">
+        <h3>Resultados típicos</h3>
+        <div class="grid-2 kpi" style="margin-top:8px">
+          <div><div class="n">8 semanas</div><div>para cerrar tu plan estratégico con OKR y tablero</div></div>
+          <div><div class="n">100% auto</div><div>carga automática de datos a tableros (sin Excel manual)</div></div>
+        </div>
+        <div class="grid-2 kpi" style="margin-top:8px">
+          <div><div class="n">+ROI</div><div>decisiones en tiempo real con KPIs leading vs lagging</div></div>
+          <div><div class="n">-Re-trabajo</div><div>procesos y reuniones con foco en ejecución</div></div>
+        </div>
+        <div style="margin-top:10px">
+          <span class="tag">Planificación Estratégica</span>
+          <span class="tag">Transformación Digital</span>
+          <span class="tag">Power BI</span>
+          <span class="tag">OKR / KPIs</span>
+          <span class="tag">Acompañamiento Ejecutivo</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <h2>Servicios</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Planificación estratégica (8 semanas)</h3>
+          <p>Diagnóstico, entrevistas, redefinición de misión/visión/valores, mapa estratégico, OKR, portafolio de iniciativas y tablero ejecutivo. Talleres de comunicación para alinear al equipo.</p>
+        </div>
+        <div class="card">
+          <h3>Transformación digital & KPIs</h3>
+          <p>Definición de indicadores críticos, mockups de dashboards, integración a ERP/BD, <em>ETL</em> y publicación en Power BI con actualización automática. Capacitación de uso y análisis.</p>
+        </div>
+        <div class="card">
+          <h3>Acompañamiento ejecutivo</h3>
+          <p>Mentoría hands-on (CEO/COO) para asegurar la ejecución: rituales de gestión, one-on-ones, priorización y gobierno de proyectos. Enfoque directo y realista.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="proceso">
+      <h2>Proceso de trabajo</h2>
+      <div class="grid-3 process">
+        <div class="card step">
+          <strong>Kickoff</strong>
+          <p>Sesión inicial, objetivos, alcance y KPIs de éxito. Definimos "lo que mueve la aguja".</p>
+        </div>
+        <div class="card step">
+          <strong>Diagnóstico & diseño</strong>
+          <p>Assessment, entrevistas y blueprint del tablero/OKR. Priorizamos iniciativas.</p>
+        </div>
+        <div class="card step">
+          <strong>Ejecución & adopción</strong>
+          <p>Automatización de datos, tableros en vivo y cadencia de gestión. Entrenamiento al equipo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <div class="grid-2">
+        <div class="card">
+          <p>Soy <strong>Marco Noda</strong>, ejecutivo y consultor con trayectoria en LATAM y EE.UU. He liderado ventas, operaciones y TI; hoy ayudo a empresas a <em>aclarar estrategia, medir lo que importa y ejecutar sin excusas</em>.</p>
+          <p>Especialidad en: <strong>estrategia, transformación digital, KPIs, Power BI</strong> y <strong>mejora continua</strong>.</p>
+        </div>
+        <div class="card">
+          <h3>En qué creo</h3>
+          <ul>
+            <li>Disciplina > Motivación</li>
+            <li>Datos claros → decisiones claras</li>
+            <li>Reuniones con propósito y métrica</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <div class="grid-2">
+        <div class="card">
+          <p>Cuéntame de tu empresa y agendamos una llamada exploratoria.</p>
+          <p><strong>Email:</strong> <a href="mailto:marco@marconoda.com">marco@marconoda.com</a><br>
+             <strong>WhatsApp MX:</strong> <a href="https://wa.me/528126447996" target="_blank" rel="noopener">+52 81 2644 7996</a><br>
+             <strong>Tel. US:</strong> +1 787 628 6807
+          </p>
+          <div class="disclaimer">¿Ya trabajas con Microsoft 365, SAP, Salesforce o Power BI? Perfecto, me integro a tu stack.</div>
+        </div>
+        <div class="card">
+          <form method="post" action="mailto:marco@marconoda.com" enctype="text/plain">
+            <label>Nombre<br><input required name="nombre" style="width:100%;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.15);background:#0b0e14;color:var(--text)"></label><br><br>
+            <label>Empresa<br><input name="empresa" style="width:100%;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.15);background:#0b0e14;color:var(--text)"></label><br><br>
+            <label>Mensaje<br><textarea required name="mensaje" rows="5" style="width:100%;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.15);background:#0b0e14;color:var(--text)"></textarea></label><br><br>
+            <button class="btn" type="submit">Enviar</button>
+            <div class="disclaimer" style="margin-top:8px">Tip: si lo prefieres, escribe directo a <a href="mailto:marco@marconoda.com">marco@marconoda.com</a></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="grid-2">
+        <div>© <span id="y"></span> Marco Noda. Todos los derechos reservados.</div>
+        <div style="text-align:right">Hecho con HTML estático — rápido, seguro y sin costos de hosting.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
